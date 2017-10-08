@@ -11,6 +11,7 @@ Here you can see all commands explained. You can see the arguments which are pos
 * [[/bw addteam|Commands#bw-addteam-game-name-color-players]]
 * [[/bw save|Commands#bw-save-game]]
 * [[/bw setregion|Commands#bw-setregion-game-id]]
+* [[/bw setbaseregion|Commands#bw-setbaseregion-game-id]]
 * [[/bw join|Commands#bw-join-game]]
 * [[/bw setspawn|Commands#bw-setspawn-game-team]]
 * [[/bw setlobby|Commands#bw-setlobby-game]]
@@ -97,6 +98,9 @@ Saves a games. This command is needed for every game change! If you change a gam
 
 ## /bw setregion {game} {id}
 Executing this command sets a region corner. 2 corners (loc1 and loc2) are needed to save/set a region. To set a region you have to fly to the right-upper corner of the game region and set loc1. After that you have to fly to the left bottom corner and set the game region loc2 with this command.
+
+## /bw setregion {game} {team} {id}
+Executing this command sets a base region corner. 2 corners (loc1 and loc2) are needed to save/set a region. To set a region you have to fly to the right-upper corner of the base region and set loc1. After that you have to fly to the left bottom corner and set the base region loc2 with this command.
 
 **Permission** bw.setup
 
