@@ -361,14 +361,13 @@ Feel free to modify `display-name` or `lore` or `price` values, but better keep 
       - type: IRON_INGOT
         amount: 3
       reward:
-      - type: BARRIER
+      - type: TRIPWIRE_HOOK
         meta:
           ==: ItemMeta
           meta-type: UNSPECIFIC
           display-name: "Base Alarm"
           lore:
-          - "Get informed when an enemy steps into your base"
-          - "and your enemy won't be able to move properly."
+          - "Get informed when an enemy steps into your base and your enemy won't be able to move properly."
 ```
 
 ### Warp Powder
