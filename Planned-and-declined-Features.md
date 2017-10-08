@@ -58,4 +58,4 @@
 | Spawner: Lore and Enchant | [#352](https://github.com/Yannici/bedwars-reloaded/issues/352) | 1.3.3 |
 | Endgame: Fireworks | [#375](https://github.com/Yannici/bedwars-reloaded/issues/375) | 1.3.4 |
 | Custom Shop | [#172](https://github.com/Yannici/bedwars-reloaded/issues/172) | 1.3.4 |
-| Arrowblocker | [#534] (https://github.com/BedwarsRel/BedwarsRel/issues/534) | 1.3.4 |
+| Arrowblocker | [#534] (https://github.com/maxosprojects/BedwarsRel/issues/534) | 1.3.4 |

@@ -1,27 +1,27 @@
 ## Setup
 
-[Step by Step Instructions](https://github.com/BedwarsRel/BedwarsRel/wiki/Instructions)
+[Step by Step Instructions](https://github.com/maxosprojects/BedwarsRel/wiki/Instructions)
 
-[FAQ](https://github.com/BedwarsRel/BedwarsRel/wiki/FAQ)
+[FAQ](https://github.com/maxosprojects/BedwarsRel/wiki/FAQ)
 
 ### Further Details
 
 #### Configuration Files
-- [config.yml](https://github.com/BedwarsRel/BedwarsRel/wiki/Configuration)
-- [shop.yml](https://github.com/BedwarsRel/BedwarsRel/wiki/shop.yml)
+- [config.yml](https://github.com/maxosprojects/BedwarsRel/wiki/Configuration)
+- [shop.yml](https://github.com/maxosprojects/BedwarsRel/wiki/shop.yml)
 
 #### Admin-Information
-- [Commands](https://github.com/BedwarsRel/BedwarsRel/wiki/Commands)
-- [Permissions](https://github.com/BedwarsRel/BedwarsRel/wiki/Permissions)
-- [Localization](https://github.com/BedwarsRel/BedwarsRel/wiki/Localization)
-- [Updating the Plugin](https://github.com/BedwarsRel/BedwarsRel/wiki/Updates)
+- [Commands](https://github.com/maxosprojects/BedwarsRel/wiki/Commands)
+- [Permissions](https://github.com/maxosprojects/BedwarsRel/wiki/Permissions)
+- [Localization](https://github.com/maxosprojects/BedwarsRel/wiki/Localization)
+- [Updating the Plugin](https://github.com/maxosprojects/BedwarsRel/wiki/Updates)
 
 #### Useful Information
-- [Team Colors](https://github.com/BedwarsRel/BedwarsRel/wiki/Teamcolor)
-- [Implementing WebStats](https://github.com/BedwarsRel/BedwarsRel/wiki/Webstats)
+- [Team Colors](https://github.com/maxosprojects/BedwarsRel/wiki/Teamcolor)
+- [Implementing WebStats](https://github.com/maxosprojects/BedwarsRel/wiki/Webstats)
 
 ## Support
-- [HowTo: Write an Issue](https://github.com/BedwarsRel/BedwarsRel/wiki/HowTo:-Write-an-Issue)
-- [Planned and Declined Features](https://github.com/BedwarsRel/BedwarsRel/wiki/Planned-and-declined-Features)
+- [HowTo: Write an Issue](https://github.com/maxosprojects/BedwarsRel/wiki/HowTo:-Write-an-Issue)
+- [Planned and Declined Features](https://github.com/maxosprojects/BedwarsRel/wiki/Planned-and-declined-Features)
 
-![](https://github.com/BedwarsRel/BedwarsRel/blob/master/logo.png)
+![](https://github.com/maxosprojects/BedwarsRel/blob/master/logo.png)

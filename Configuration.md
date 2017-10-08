@@ -614,7 +614,7 @@ bungeecord:
 ### Type: string (length: 2)
 ### Sets the localization which should be used. 
 ### Check the plugin description for possible languages!
-### Currently available languages: https://github.com/BedwarsRel/BedwarsRel/tree/master/src/main/resources/locale
+### Currently available languages: https://github.com/maxosprojects/BedwarsRel/tree/master/src/main/resources/locale
 ### The fallback language is en_US (english).
 locale: en_US
 

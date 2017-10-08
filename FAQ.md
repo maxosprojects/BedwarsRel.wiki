@@ -1,12 +1,12 @@
 ### **Where I can find the permissions for the plugin?**
 
-You can find all the permissions here: [https://github.com/BedwarsRel/BedwarsRel/wiki/Permissions](https://github.com/BedwarsRel/BedwarsRel/wiki/Permissions)
+You can find all the permissions here: [https://github.com/maxosprojects/BedwarsRel/wiki/Permissions](https://github.com/maxosprojects/BedwarsRel/wiki/Permissions)
 
 ***
 
 ### **Where I can find the commands for the plugin?**
 
-Type `/bw help` when plugin is activated or read them on the Github-Wiki page here: [https://github.com/BedwarsRel/BedwarsRel/wiki/CommandsYou](https://github.com/BedwarsRel/BedwarsRel/wiki/CommandsYou)
+Type `/bw help` when plugin is activated or read them on the Github-Wiki page here: [https://github.com/maxosprojects/BedwarsRel/wiki/CommandsYou](https://github.com/maxosprojects/BedwarsRel/wiki/CommandsYou)
 
 ***
 
@@ -24,7 +24,7 @@ This is caused by your server settings or another plugin. Try to set `spawn-prot
 
 ### **I want to modify the locale files**
 
-You can find all information about this here: [https://github.com/BedwarsRel/BedwarsRel/wiki/Localization](https://github.com/BedwarsRel/BedwarsRel/wiki/Localization)
+You can find all information about this here: [https://github.com/maxosprojects/BedwarsRel/wiki/Localization](https://github.com/maxosprojects/BedwarsRel/wiki/Localization)
 
 ***
 
