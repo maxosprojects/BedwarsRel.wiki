@@ -99,7 +99,7 @@ Saves a games. This command is needed for every game change! If you change a gam
 ## /bw setregion {game} {id}
 Executing this command sets a region corner. 2 corners (loc1 and loc2) are needed to save/set a region. To set a region you have to fly to the right-upper corner of the game region and set loc1. After that you have to fly to the left bottom corner and set the game region loc2 with this command.
 
-## /bw setregion {game} {team} {id}
+## /bw setbaseregion {game} {team} {id}
 Executing this command sets a base region corner. 2 corners (loc1 and loc2) are needed to save/set a region. To set a region you have to fly to the right-upper corner of the base region and set loc1. After that you have to fly to the left bottom corner and set the base region loc2 with this command.
 
 **Permission** bw.setup
