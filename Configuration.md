@@ -900,6 +900,72 @@ specials:
       amplifier: 2
       ambient: true
       has-particles: true
+
+  # Base Alarm settings
+  base-alarm:
+
+    # Alarm play sound
+    # type: boolean
+    # Set to true, to play sound when someone step into a trap (sound only to players
+    # of the team, which placed the trap)
+    play-sound: true
+
+    # List of effects the player gets after stepping on a trap
+    effects:
+
+    # Now the custom PotionEffect
+    # It is a list of effects
+    - ==: PotionEffect
+      
+      # Potion id
+      # type: int
+      # The id 15 means the PotionEffect Blindness
+      # You can find a list of possible effect ids you can use on http://minecraft-helpandinfo.weebly.com/potion-effects-ids.html
+      effect: 15
+      
+      
+      # Effect duration in ticks (20 ticks = 1 second)
+      # type: int
+      # The duration the trapeffect will have effects on the player in ticks
+      # 100 ticks is default (5 seconds)
+      duration: 100
+    
+      # Effect amplifier
+      # type: int
+      # The higher the value, the heavier the effect.
+      amplifier: 2
+      
+      # Effect ambient
+      # type: boolean
+      # Makes potion effect produce more, translucent, particles.
+      ambient: true
+      
+      # Effect has particles
+      # type: boolean
+      # Set to true, if trap effect should generate particles around the player
+      has-particles: true
+    
+    # Two more examples
+    # Feel free to customize and add more effects
+    - ==: PotionEffect
+      
+      # PotionEffect Weakness
+      effect: 18
+      
+      duration: 100
+      amplifier: 2
+      ambient: true
+      has-particles: true
+      
+    - ==: PotionEffect
+    
+      # PotionEffect Slowness
+      effect: 2
+       
+      duration: 100
+      amplifier: 2
+      ambient: true
+      has-particles: true
   
   # TNT-Creature settings
   tntsheep:
