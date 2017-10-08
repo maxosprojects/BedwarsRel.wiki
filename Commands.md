@@ -11,7 +11,7 @@ Here you can see all commands explained. You can see the arguments which are pos
 * [[/bw addteam|Commands#bw-addteam-game-name-color-players]]
 * [[/bw save|Commands#bw-save-game]]
 * [[/bw setregion|Commands#bw-setregion-game-id]]
-* [[/bw setbaseregion|Commands#bw-setbaseregion-game-id]]
+* [[/bw setbaseregion|Commands#bw-setbaseregion-game-team-id]]
 * [[/bw join|Commands#bw-join-game]]
 * [[/bw setspawn|Commands#bw-setspawn-game-team]]
 * [[/bw setlobby|Commands#bw-setlobby-game]]
